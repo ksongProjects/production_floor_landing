@@ -47,8 +47,8 @@ export function Cta() {
         <p className="eyebrow">Get started</p>
         <h2>Live on your first floor in a day.</h2>
         <p className="lead">
-          See a live plant running, then run a measured 30-day pilot with direct founder
-          support.
+          Tour a live demo plant as an executive, a manager or an operator. Then run a measured
+          30-day pilot with direct founder support.
         </p>
         <div className="actions">
           <a className="btn primary" href={contactFormHref}>
