@@ -1,4 +1,5 @@
 import { contactFormHref, SITE } from "@/site";
+import { AppQr } from "./app-qr";
 import { Brand } from "./brand";
 
 function AndroidDownloadBadge() {
@@ -39,44 +40,6 @@ function AndroidDownloadBadge() {
   );
 }
 
-function StoreQr({ label }: { label: string }) {
-  const cells = [
-    "1111111010101111111",
-    "1000001001001000001",
-    "1011101011101011101",
-    "1011101000101011101",
-    "1011101010101011101",
-    "1000001001101000001",
-    "1111111010101111111",
-    "0000000011010000000",
-    "1011011100101101011",
-    "0100100011010010100",
-    "1101101010110110110",
-    "0000000010101001010",
-    "1111111001110101101",
-    "1000001010001010010",
-    "1011101011011101101",
-    "1011101000100010011",
-    "1011101010111011100",
-    "1000001001010100011",
-    "1111111011101011101",
-  ];
-  return (
-    <svg viewBox="0 0 190 190" width="54" height="54" role="img" aria-label={label}>
-      <rect width="190" height="190" rx="14" fill="#ffffff" />
-      <g transform="translate(14 14)" fill="#0b0e12">
-        {cells.flatMap((row, y) =>
-          [...row].map((c, x) =>
-            c === "1" ? (
-              <rect key={`${x}-${y}`} x={x * 8.5} y={y * 8.5} width="8" height="8" rx="1.2" />
-            ) : null,
-          ),
-        )}
-      </g>
-    </svg>
-  );
-}
-
 export function Cta() {
   return (
     <section className="screen hero cta" id="get-started">
@@ -111,6 +74,8 @@ export function Cta() {
           <div
             style={{
               display: "inline-flex",
+              flexWrap: "wrap",
+              justifyContent: "center",
               alignItems: "center",
               gap: 12,
               padding: "8px 12px",
@@ -126,7 +91,7 @@ export function Cta() {
             >
               <AndroidDownloadBadge />
             </a>
-            <StoreQr label="QR code to download FloorOS Pro Android APK" />
+            <AppQr label="QR code to download FloorOS Pro Android APK" />
           </div>
           <p className="hero-note" style={{ marginTop: 0 }}>
             Android app available now. iOS coming soon; the web app works in any phone browser.
