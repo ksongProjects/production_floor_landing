@@ -107,8 +107,8 @@ export function Platform() {
             <p className="eyebrow">Cloud Platform, Security &amp; Governance</p>
             <h2>Cloud-hosted. No floor hardware.</h2>
             <p className="lead">
-              A browser, printed QR codes and your crew&apos;s phones. Load-tested to 1,000 live
-              viewers on a floor and 5,000 employees across sites.
+              A browser, printed QR codes and your crew&apos;s phones. Load-tested with
+              4,700 people online at once, and with 1,000 live viewers on one floor.
             </p>
             <div className="deploy">
               <div>
