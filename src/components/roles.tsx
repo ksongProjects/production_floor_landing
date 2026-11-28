@@ -143,7 +143,7 @@ const SUITES: Suite[] = [
         items: [
           "QR scanner for stations, machines and zones",
           "Timer with pace against expected time",
-          "Piece counter, pause, resume and finish",
+          "Piece counter, pause, resume and end work",
           "Job steps with drawings and photo capture",
           "Move-job queue for material handlers",
         ],
@@ -152,7 +152,7 @@ const SUITES: Suite[] = [
         category: "Voice, knowledge and AI",
         items: [
           "Voice notes on any task, also offline",
-          "Watch-out sheet when work starts",
+          "Things to watch out for when work starts, also offline",
           "Ask AI from approved SOPs, with sources",
           "Offline copy of the articles for your floor",
         ],
@@ -162,7 +162,8 @@ const SUITES: Suite[] = [
         items: [
           "Clock in and out, My shifts, My training",
           "Inbox with push notifications",
-          "Manager mode: floor overview, live units, Who is here",
+          "For managers: floors at a glance, live units on the map, Who is here",
+          "Company totals, departments, sites and people for leadership",
           "Single sign-on on the phone",
         ],
       },
