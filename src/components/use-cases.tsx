@@ -292,7 +292,7 @@ export function UseCases() {
                       <div>
                         <div className="ui-title">2 · Watch-outs and drawings</div>
                         <div className="ui-muted">
-                          Safety reminders and drawings before the timer starts
+                          Safety reminders and drawings as work starts
                         </div>
                       </div>
                       <span className="chip warn">▲ Step 3</span>

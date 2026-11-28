@@ -81,7 +81,7 @@ export function PhoneArt() {
           stroke="var(--border)"
         />
         <text x="38" y="314" fontSize="9.5" fontWeight="700" fill="var(--warn)" {...T}>
-          ▲ Watch out for
+          ▲ Things to watch out for
         </text>
         <text x="38" y="330" fontSize="9" fill="var(--text)" {...T}>
           Check lug torque on Sec 3
@@ -169,7 +169,7 @@ export function PhoneArt() {
         />
         <circle cx="42" cy="258" r="6" fill="var(--live)" />
         <text x="56" y="255" fontSize="10" fontWeight="700" fill="var(--text)" {...T}>
-          Hold to record note
+          Hold to record
         </text>
         <text x="56" y="270" fontSize="8.5" fill="var(--muted)" {...T}>
           Live transcript → web
@@ -204,7 +204,7 @@ export function PhoneArt() {
           fill="#fff"
           {...T}
         >
-          Finish
+          End work
         </text>
         <rect x="38" y="346" width="124" height="22" rx="11" fill="var(--bg-alt)" />
         <text x="100" y="361" textAnchor="middle" fontSize="9" fill="var(--muted)" {...T}>
