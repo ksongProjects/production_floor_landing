@@ -58,8 +58,7 @@ Vercel production domain) pointing at the domain visitors use.
 3. Optional: add a custom domain; set `NEXT_PUBLIC_SITE_URL` if it differs from the Vercel
    production domain (used for social cards, robots and sitemap).
 
-`vercel.json` skips builds when a commit does not touch this app or the lockfile, and adds basic
-security headers. Production deploys follow `main`; other branches get preview URLs.
+`vercel.json` adds basic security headers. Production deploys follow `main`; other branches get preview URLs.
 
 The page links to the production platform at
 https://prod.flooros.dev; it does not call it. The only outside call is the contact form post to Web3Forms.
