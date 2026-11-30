@@ -154,7 +154,7 @@ const SUITES: Suite[] = [
         items: [
           "Voice notes on any task, also offline",
           "Things to watch out for when work starts, also offline",
-          "Ask AI from approved SOPs, with sources",
+          "Ask AI from SOPs, voice notes and the live floor, with sources",
           "Offline copy of the articles for your floor",
         ],
       },

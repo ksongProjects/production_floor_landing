@@ -154,8 +154,8 @@ const SHOWCASES: ShowcaseBlock[] = [
         badge: "Permission-scoped",
         badgeTone: "ok",
         src: "/screenshots/ask-ai.png",
-        alt: "FloorOS Ask AI panel answering a weld station question with clickable SOP sources",
-        hint: "Answers from your approved articles and the live floor, with the sources linked.",
+        alt: "FloorOS Ask AI panel answering a weld station question, with articles and voice notes as clickable sources",
+        hint: "Answers from your approved articles, voice notes and the live floor, with the sources linked.",
       },
       {
         id: "knowledge-review",
