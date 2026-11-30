@@ -52,7 +52,8 @@ const SUITES: Suite[] = [
       {
         category: "Security and integration",
         items: [
-          "SSO with Microsoft Entra ID, Okta and Google (OIDC and SAML 2.0)",
+          "Invite people by email; they use a password, Google or Microsoft",
+          "Company SSO with Microsoft Entra ID, Okta and Google (OIDC and SAML 2.0)",
           "Roles per site and floor, audit log, nightly backups",
           "API keys and signed webhooks for your ERP or warehouse system",
           "AI off until enabled, with a monthly budget cap",
@@ -107,7 +108,7 @@ const SUITES: Suite[] = [
         category: "Automate, people and knowledge",
         items: [
           "Workflow builder with dry-run, run history and a kill switch",
-          "Who is here, shifts and training sign-off with expiry",
+          "Who is here by department and team, shifts, training sign-off with expiry",
           "Inbox: send jobs and notices to a person, team, role or floor",
           "Knowledge base with a safety-first review queue",
           "Advisor suggestions a person accepts or dismisses",
@@ -161,10 +162,10 @@ const SUITES: Suite[] = [
         category: "Shifts and lead tools",
         items: [
           "Clock in and out, My shifts, My training",
-          "Inbox with push notifications",
+          "Inbox with push notifications, and a bell on Home",
           "For managers: floors at a glance, live units on the map, Who is here",
           "Company totals, departments, sites and people for leadership",
-          "Single sign-on on the phone",
+          "Sign in with a password, Google, Microsoft or your company SSO",
         ],
       },
     ],
