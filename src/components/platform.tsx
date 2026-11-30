@@ -114,8 +114,8 @@ export function Platform() {
               <div>
                 <h3>Identity and isolation</h3>
                 <p>
-                  SSO with Entra ID, Okta or Google, tenant isolation, server-checked roles, audit
-                  log and nightly backups.
+                  People join by invite only, with a password, Google, Microsoft or your company
+                  SSO. Tenant isolation, server-checked roles, audit log and nightly backups.
                 </p>
               </div>
               <div>

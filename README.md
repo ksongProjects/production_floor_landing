@@ -6,7 +6,7 @@ screenshots and cloud security architecture, with links to sign in to the platfo
 contact us.
 
 - Next.js with `output: "export"`: `next build` writes plain static files to `out/`.
-- Server components, except the screenshot tabs (`use-cases.tsx`). Illustrations are inline SVG
+- Server components, except the screenshot tabs (`use-cases.tsx`) and the clips (`clip.tsx`). Illustrations are inline SVG
   drawn at build time; scroll reveals are CSS only and switch off with reduced motion.
 - Light and dark themes follow the visitor's system setting.
 
@@ -29,7 +29,11 @@ latest Android release. No prices, plan names or iPhone dates. What was checked 
 is left, is in `docs/content-sync.md` of the app's repository.
 
 - **Screenshots** (`public/screenshots/`) are copies of `docs/demo/screenshots/` there: 1600 x
-  1000, dark mode, seeded demo data with live mode running. Retake them there first, then copy.
+  1000, dark mode, seeded demo data with live mode running. The phone ones are 720 x 1616, from
+  the real Android app. Retake them there first (`docs/demo/capture/README.md`), then copy.
+- **Clips** (`public/clips/`) are copies of `docs/demo/clips/` there: silent H.264, with each
+  clip's first frame as a JPEG. They load and play only while on screen, can be paused, and
+  wait for a press when the visitor prefers reduced motion.
 - **App QR code** (`src/components/app-qr.tsx`) holds `androidAppUrl` from `src/site.ts`. If that
   link changes, make the path again with the `qrcode` package (`create(url, {
   errorCorrectionLevel: "L" })`, one `M x y h w v1 h-w z` per run of dark modules) and scan it

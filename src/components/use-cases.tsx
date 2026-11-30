@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { PhoneArt } from "./visuals/phone";
+import { Clip } from "./clip";
 
 type ShotTab = {
   id: string;
@@ -10,6 +10,8 @@ type ShotTab = {
   badge: string;
   badgeTone?: "live" | "ok" | "warn" | "default";
   src: string;
+  /** A clip in /clips that plays instead of the picture. */
+  clip?: string;
   alt: string;
   /** One line under the tab's label: what this screen shows. */
   hint: string;
@@ -33,6 +35,7 @@ const SHOWCASES: ShowcaseBlock[] = [
         badge: "● Live",
         badgeTone: "live",
         src: "/screenshots/command-center.png",
+        clip: "command-center",
         alt: "FloorOS Command center map with four plants and the Riverside Plant details open: people here, output today, on pace, current bottleneck and needs attention",
         hint: "All plants on one map. Click one for live numbers, the bottleneck and what needs attention.",
       },
@@ -59,6 +62,7 @@ const SHOWCASES: ShowcaseBlock[] = [
         badge: "Units by state",
         badgeTone: "live",
         src: "/screenshots/map-live.png",
+        clip: "map-live",
         alt: "FloorOS live floor map from the top with unit tokens coloured by state, a status strip with counts, a unit hover card and the Needs attention list",
         hint: "Every unit by state. Point at one to see who is on it and why it waits.",
       },
@@ -79,6 +83,7 @@ const SHOWCASES: ShowcaseBlock[] = [
         badge: "Delayed first",
         badgeTone: "warn",
         src: "/screenshots/board.png",
+        clip: "board",
         alt: "FloorOS live station Board with pace bars and delayed stations first",
         hint: "One card per station: who, which task, and a pace bar. Trouble sorts to the top.",
       },
@@ -95,6 +100,7 @@ const SHOWCASES: ShowcaseBlock[] = [
         badge: "● Run history",
         badgeTone: "ok",
         src: "/screenshots/automate.png",
+        clip: "automate",
         alt: "FloorOS Automate workflow Problem to repair job with its run history",
         hint: "A reported problem becomes a repair job for the first free, trained person. Every run is logged.",
       },
@@ -121,6 +127,7 @@ const SHOWCASES: ShowcaseBlock[] = [
         badge: "Figures checked",
         badgeTone: "ok",
         src: "/screenshots/bottlenecks-ai.png",
+        clip: "bottlenecks",
         alt: "FloorOS Bottlenecks report naming the Wiring step as bottleneck, with likely causes and four suggested fixes",
         hint: "Names the step that limits output, explains why and suggests fixes.",
       },
@@ -147,8 +154,8 @@ const SHOWCASES: ShowcaseBlock[] = [
         badge: "Permission-scoped",
         badgeTone: "ok",
         src: "/screenshots/ask-ai.png",
-        alt: "FloorOS Ask AI panel answering a weld station question with clickable SOP sources",
-        hint: "Answers from your approved articles and the live floor, with the sources linked.",
+        alt: "FloorOS Ask AI panel answering a weld station question, with articles and voice notes as clickable sources",
+        hint: "Answers from your approved articles, voice notes and the live floor, with the sources linked.",
       },
       {
         id: "knowledge-review",
@@ -169,6 +176,33 @@ const SHOWCASES: ShowcaseBlock[] = [
         src: "/screenshots/voice-note.png",
         alt: "FloorOS voice note with its summary, key points, watch-out tags and transcript",
         hint: "A spoken note becomes a transcript, a summary and watch-out tags.",
+      },
+    ],
+  },
+  {
+    tag: "6 · People & access",
+    title: "Who is here, and what each person can open",
+    tabs: [
+      {
+        id: "who-is-here",
+        label: "Who is here",
+        crumb: "Manager · People · Who is here",
+        badge: "● Live",
+        badgeTone: "live",
+        src: "/screenshots/who-is-here.png",
+        clip: "who-is-here",
+        alt: "FloorOS Who is here page with each department's people by state, and everyone in Wiring with the task they are on",
+        hint: "Pick a department or team to see who is working, on break, busy or free.",
+      },
+      {
+        id: "invite-employee",
+        label: "Invite by email",
+        crumb: "Admin · People · Employees · Add employee",
+        badge: "No self sign-up",
+        badgeTone: "default",
+        src: "/screenshots/invite-employee.png",
+        alt: "FloorOS Add employee form with company roles, an email for the invite and access to one floor as a welder",
+        hint: "Choose roles and floors, then send a one-time link. The person must type their name exactly as you entered it.",
       },
     ],
   },
@@ -220,14 +254,25 @@ function ShowcaseWindow({ block }: { block: ShowcaseBlock }) {
         </div>
 
         <div className="shot-frame">
-          <img
-            src={active.src}
-            alt={active.alt}
-            width={1600}
-            height={1000}
-            loading="lazy"
-            className="shot-img"
-          />
+          {active.clip ? (
+            <Clip
+              key={active.id}
+              name={active.clip}
+              label={active.alt}
+              width={1600}
+              height={1000}
+              className="shot-img"
+            />
+          ) : (
+            <img
+              src={active.src}
+              alt={active.alt}
+              width={1600}
+              height={1000}
+              loading="lazy"
+              className="shot-img"
+            />
+          )}
         </div>
       </div>
     </article>
@@ -242,7 +287,7 @@ export function UseCases() {
           <p className="eyebrow">Real product screens</p>
           <h2>See FloorOS running.</h2>
           <p className="lead">
-            Real screens, demo data. Pick a view above each screen.
+            Real screens and clips, demo data. Pick a view above each screen.
           </p>
         </div>
 
@@ -253,7 +298,7 @@ export function UseCases() {
 
           <article className="case-block reveal">
             <div className="case-head">
-              <span className="tag">6 · Pro (Android)</span>
+              <span className="tag">7 · Pro (Android)</span>
               <h3>Scan, work, speak, ask. Even offline.</h3>
               <p className="case-summary">
                 The phone app for operators. Works without Wi-Fi and syncs when back in range.
@@ -267,13 +312,35 @@ export function UseCases() {
                   <span />
                 </div>
                 <div className="app-crumb">
-                  FloorOS Pro · <strong>Android Trades App</strong> · Wiring Bay 2 (Sam K.)
+                  FloorOS Pro · <strong>Android app</strong> · Fab Hall A
                 </div>
                 <span className="chip ok">● Offline-ready queue</span>
               </div>
               <div className="app-body split-2">
                 <div className="pro-showcase">
-                  <PhoneArt />
+                  <div className="pro-phones">
+                    <figure>
+                      <Clip
+                        name="phone-work"
+                        label="FloorOS Pro on Android: opening the job in progress, with its requirements, timer, pace bar and piece buttons"
+                        width={720}
+                        height={1616}
+                        className="phone-img"
+                      />
+                      <figcaption>An operator&apos;s job</figcaption>
+                    </figure>
+                    <figure>
+                      <img
+                        src="/screenshots/phone-map.png"
+                        alt="FloorOS Pro on Android: a manager's floor with stations active, people, pieces today and the live map"
+                        width={720}
+                        height={1616}
+                        loading="lazy"
+                        className="phone-img"
+                      />
+                      <figcaption>A manager&apos;s floor</figcaption>
+                    </figure>
+                  </div>
                 </div>
                 <div className="ui-stack">
                   <div className="ui-card">
