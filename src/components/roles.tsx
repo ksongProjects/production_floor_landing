@@ -72,7 +72,7 @@ const SUITES: Suite[] = [
       },
       {
         title: "Workflows",
-        detail: "Send a job to the first free, trained person when something happens.",
+        detail: "When something happens, send a job to a team or its next free person.",
       },
       {
         title: "Orders, lines and inventory",
@@ -119,7 +119,7 @@ const SUITES: Suite[] = [
   {
     tag: "Floor Workers & Trades Operators",
     title: "Pro",
-    sub: "The Android app for the floor: scan, work, speak, ask. Works offline.",
+    sub: "The Android app for the floor: scan, work and speak, even offline. Ask when connected.",
     major: [
       {
         title: "One scan to start",
@@ -135,7 +135,7 @@ const SUITES: Suite[] = [
       },
       {
         title: "Offline queue",
-        detail: "Keep working without Wi-Fi. Everything syncs once, back in range.",
+        detail: "Keep working without Wi-Fi. Your work syncs once, back in range.",
       },
     ],
     groups: [
@@ -153,9 +153,9 @@ const SUITES: Suite[] = [
         category: "Voice, knowledge and AI",
         items: [
           "Voice notes on any task, also offline",
-          "Things to watch out for when work starts, also offline",
+          "Things to watch out for when work starts",
           "Ask AI from SOPs, voice notes and the live floor, with sources",
-          "Offline copy of the articles for your floor",
+          "Articles you have opened on the phone, also offline",
         ],
       },
       {
