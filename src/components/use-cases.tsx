@@ -102,7 +102,7 @@ const SHOWCASES: ShowcaseBlock[] = [
         src: "/screenshots/automate.png",
         clip: "automate",
         alt: "FloorOS Automate workflow Problem to repair job with its run history",
-        hint: "A reported problem becomes a repair job for the first free, trained person. Every run is logged.",
+        hint: "A reported problem becomes a repair job for the Maintenance team. Every run is logged.",
       },
       {
         id: "shift-report",

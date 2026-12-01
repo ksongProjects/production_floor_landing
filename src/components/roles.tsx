@@ -72,7 +72,7 @@ const SUITES: Suite[] = [
       },
       {
         title: "Workflows",
-        detail: "Send a job to the first free, trained person when something happens.",
+        detail: "When something happens, send a job to a team or its next free person.",
       },
       {
         title: "Orders, lines and inventory",
