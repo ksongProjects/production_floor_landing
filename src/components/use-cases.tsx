@@ -299,9 +299,10 @@ export function UseCases() {
           <article className="case-block reveal">
             <div className="case-head">
               <span className="tag">7 · Pro (Android)</span>
-              <h3>Scan, work, speak, ask. Even offline.</h3>
+              <h3>Scan, work and speak, even offline</h3>
               <p className="case-summary">
-                The phone app for operators. Works without Wi-Fi and syncs when back in range.
+                The phone app for operators. Scans, work and voice notes sync when back in range.
+                Ask AI needs a connection.
               </p>
             </div>
             <div className="app-window">
