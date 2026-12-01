@@ -22,7 +22,7 @@ function Box({
         y={y}
         width={w}
         height={64}
-        rx={12}
+        rx={6}
         fill={accent ? "var(--accent)" : "var(--surface)"}
         stroke={accent ? "none" : "var(--border)"}
       />

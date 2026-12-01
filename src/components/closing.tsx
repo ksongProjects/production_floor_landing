@@ -5,7 +5,7 @@ import { Brand } from "./brand";
 function AndroidDownloadBadge() {
   return (
     <svg viewBox="0 0 220 48" width="210" height="45" aria-hidden="true">
-      <rect width="220" height="48" rx="8" fill="#0b0e12" stroke="#303742" strokeWidth="1.2" />
+      <rect width="220" height="48" rx="4" fill="#0b0e12" stroke="#303742" strokeWidth="1.2" />
       <g transform="translate(15 11)">
         <path
           d="M5.2 6.8 3.6 4.1a.6.6 0 0 1 1-.6l1.7 2.8a9.8 9.8 0 0 1 7.4 0l1.7-2.8a.6.6 0 1 1 1 .6l-1.6 2.7A8.8 8.8 0 0 1 19 14H1a8.8 8.8 0 0 1 4.2-7.2Z"
@@ -79,7 +79,7 @@ export function Cta() {
               alignItems: "center",
               gap: 12,
               padding: "8px 12px",
-              borderRadius: 12,
+              borderRadius: "var(--radius-lg)",
               background: "rgb(255 255 255 / 0.05)",
               border: "1px solid rgb(255 255 255 / 0.14)",
             }}
