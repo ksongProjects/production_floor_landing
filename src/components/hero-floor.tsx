@@ -128,7 +128,7 @@ export function HeroFloor() {
       </circle>
 
       <LiveDot x={6.5} y={2} z={1.2} color="#66bb6a" />
-      <LiveDot x={10.5} y={2} z={1.2} color="#f87171" />
+      <LiveDot x={10.5} y={2} z={1.2} color="#ff6b6b" />
       <LiveDot x={6.5} y={9} z={1.2} />
       <LiveDot x={14} y={2} z={1.6} color="#66bb6a" />
 
