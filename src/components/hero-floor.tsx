@@ -63,7 +63,7 @@ function Label({
           textAnchor="middle"
           fontSize="11"
           fontWeight="600"
-          fill="#eef1f5"
+          fill="#e6e9ed"
           fontFamily="system-ui, sans-serif"
         >
           {text}
@@ -104,14 +104,14 @@ export function HeroFloor() {
         className="flow-wire"
         opacity="0.7"
       />
-      <circle r="5" fill="#4c8dff" stroke="#eef1f5" strokeWidth="1.6">
+      <circle r="5" fill="#4c8dff" stroke="#e6e9ed" strokeWidth="1.6">
         <animateMotion
           dur="5.5s"
           repeatCount="indefinite"
           path={`M${p1x.toFixed(1)},${p1y.toFixed(1)} L${p2x.toFixed(1)},${p2y.toFixed(1)}`}
         />
       </circle>
-      <circle r="5" fill="#66bb6a" stroke="#eef1f5" strokeWidth="1.6">
+      <circle r="5" fill="#66bb6a" stroke="#e6e9ed" strokeWidth="1.6">
         <animateMotion
           dur="5.5s"
           begin="-2.75s"
@@ -119,7 +119,7 @@ export function HeroFloor() {
           path={`M${p1x.toFixed(1)},${p1y.toFixed(1)} L${p2x.toFixed(1)},${p2y.toFixed(1)}`}
         />
       </circle>
-      <circle r="4.5" fill="#ff8a3d" stroke="#eef1f5" strokeWidth="1.5">
+      <circle r="4.5" fill="#ff8a3d" stroke="#e6e9ed" strokeWidth="1.5">
         <animateMotion
           dur="7s"
           repeatCount="indefinite"
@@ -128,7 +128,7 @@ export function HeroFloor() {
       </circle>
 
       <LiveDot x={6.5} y={2} z={1.2} color="#66bb6a" />
-      <LiveDot x={10.5} y={2} z={1.2} color="#f87171" />
+      <LiveDot x={10.5} y={2} z={1.2} color="#ff6b6b" />
       <LiveDot x={6.5} y={9} z={1.2} />
       <LiveDot x={14} y={2} z={1.6} color="#66bb6a" />
 

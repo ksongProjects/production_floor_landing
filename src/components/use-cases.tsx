@@ -164,7 +164,7 @@ const SHOWCASES: ShowcaseBlock[] = [
         badge: "Safety first",
         badgeTone: "warn",
         src: "/screenshots/knowledge-review.png",
-        alt: "FloorOS Knowledge Review queue with a safety proposal awaiting approval",
+        alt: "FloorOS Knowledge Review: an addition to the Weld 1A fixture setup article, with the voice note lines behind it, awaiting approval",
         hint: "AI drafts SOP changes from voice notes. Nothing publishes without approval.",
       },
       {
