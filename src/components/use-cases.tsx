@@ -52,7 +52,35 @@ const SHOWCASES: ShowcaseBlock[] = [
     ],
   },
   {
-    tag: "2 · Live floor",
+    tag: "2 · Plan to ship",
+    title: "Know which orders will be late, then put them on the line",
+    tabs: [
+      {
+        id: "planning-queue",
+        label: "Queue",
+        crumb: "Planner · Planning · Queue",
+        badge: "Late risk first",
+        badgeTone: "warn",
+        src: "/screenshots/planning-queue.png",
+        clip: "planning-release",
+        alt: "FloorOS Planning Queue with a rush order marked Won't make it, released to the Skid build line, with each step on its stage and floor",
+        hint: "Every order not started yet, with its late risk. One click puts it on its line.",
+      },
+      {
+        id: "line-flow",
+        label: "Line",
+        crumb: "Manager · Fab Hall A · Line · Skid build",
+        badge: "● Stage by stage",
+        badgeTone: "live",
+        src: "/screenshots/line-flow.png",
+        clip: "line-flow",
+        alt: "FloorOS Line tab for Fab Hall A: the Skid build line from supply through Receive, Fit, weld & wire, Staging and QC, with units per stage by state",
+        hint: "Follow the order from receiving to shipping, with the bottleneck stage marked.",
+      },
+    ],
+  },
+  {
+    tag: "3 · Live floor",
     title: "See which units move and which wait",
     tabs: [
       {
@@ -87,10 +115,21 @@ const SHOWCASES: ShowcaseBlock[] = [
         alt: "FloorOS live station Board with pace bars and delayed stations first",
         hint: "One card per station: who, which task, and a pace bar. Trouble sorts to the top.",
       },
+      {
+        id: "ai-suggestions",
+        label: "AI Suggestions",
+        crumb: "Manager · Fab Hall A · Board · Suggestions",
+        badge: "People decide",
+        badgeTone: "ok",
+        src: "/screenshots/ai-suggestions.png",
+        clip: "ai-suggestions",
+        alt: "FloorOS Board with AI Suggestions for Fab Hall A: open a station, flag delays for a meeting, stage a waiting unit, each with what it is based on",
+        hint: "AI reads the live floor every hour, or when asked, and suggests what to do now.",
+      },
     ],
   },
   {
-    tag: "3 · Automate",
+    tag: "4 · Automate",
     title: "Workflows close the gaps between jobs",
     tabs: [
       {
@@ -100,9 +139,9 @@ const SHOWCASES: ShowcaseBlock[] = [
         badge: "● Run history",
         badgeTone: "ok",
         src: "/screenshots/automate.png",
-        clip: "automate",
+        clip: "automate-problem",
         alt: "FloorOS Automate workflow Problem to repair job with its run history",
-        hint: "A reported problem becomes a repair job for the Maintenance team. Every run is logged.",
+        hint: "A reported problem becomes a repair job for Maintenance, and a declined job goes to the next free person. Every run is logged.",
       },
       {
         id: "shift-report",
@@ -117,7 +156,7 @@ const SHOWCASES: ShowcaseBlock[] = [
     ],
   },
   {
-    tag: "4 · Bottlenecks",
+    tag: "5 · Bottlenecks",
     title: "The bottleneck, why, and what to do",
     tabs: [
       {
@@ -144,17 +183,17 @@ const SHOWCASES: ShowcaseBlock[] = [
     ],
   },
   {
-    tag: "5 · Knowledge & Ask AI",
+    tag: "6 · Knowledge & Ask AI",
     title: "Spoken know-how becomes approved SOPs",
     tabs: [
       {
         id: "ask-ai",
         label: "Ask AI",
-        crumb: "Ask AI · Answers with sources",
+        crumb: "Ask AI · Floor: Fab Hall A",
         badge: "Permission-scoped",
         badgeTone: "ok",
-        src: "/screenshots/ask-ai.png",
-        alt: "FloorOS Ask AI panel answering a weld station question, with articles and voice notes as clickable sources",
+        src: "/screenshots/ask-floor.png",
+        alt: "FloorOS Ask AI on the Fab Hall A Board, answering what needs attention on the floor right now: a cracked fixture clamp, paused work and open jobs",
         hint: "Answers from your approved articles, voice notes and the live floor, with the sources linked.",
       },
       {
@@ -170,17 +209,18 @@ const SHOWCASES: ShowcaseBlock[] = [
       {
         id: "voice-note",
         label: "Voice note",
-        crumb: "Notes · Voice note",
+        crumb: "Notes · Voice note · Weld 1A",
         badge: "Gloves-on capture",
         badgeTone: "live",
-        src: "/screenshots/voice-note.png",
-        alt: "FloorOS voice note with its summary, key points, watch-out tags and transcript",
+        src: "/screenshots/voice-note-summary.png",
+        clip: "voice-note-summary",
+        alt: "FloorOS voice note from Weld 1A about a cracked fixture clamp, with its AI summary, key points, watch-out tags and transcript",
         hint: "A spoken note becomes a transcript, a summary and watch-out tags.",
       },
     ],
   },
   {
-    tag: "6 · People & access",
+    tag: "7 · People & access",
     title: "Who is here, and what each person can open",
     tabs: [
       {
@@ -298,7 +338,7 @@ export function UseCases() {
 
           <article className="case-block reveal">
             <div className="case-head">
-              <span className="tag">7 · Pro (Android)</span>
+              <span className="tag">8 · Pro (Android)</span>
               <h3>Scan, work and speak, even offline</h3>
               <p className="case-summary">
                 The phone app for operators. Scans, work and voice notes sync when back in range.
