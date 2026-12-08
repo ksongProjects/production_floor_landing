@@ -43,6 +43,10 @@ const SUITES: Suite[] = [
       {
         category: "Reports",
         items: [
+          "Summary of every floor, with an AI weekly brief a manager approves first",
+          "Alerts for unusual days, sent to the people who follow them",
+          "Delivery, finance, inventory and people & quality reports",
+          "Your own charts, or ask for one in plain words",
           "Bottleneck report with checked causes and suggested fixes",
           "Before / after tracking for each improvement",
           "Shift reports 15 minutes after shift end",
