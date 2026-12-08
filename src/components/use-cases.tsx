@@ -31,22 +31,22 @@ const SHOWCASES: ShowcaseBlock[] = [
       {
         id: "command-center",
         label: "Command center",
-        crumb: "Executive · Command center · Northwind Power Systems",
+        crumb: "Executive · Command center · Ironbridge Fabrication",
         badge: "● Live",
         badgeTone: "live",
         src: "/screenshots/command-center.png",
         clip: "command-center",
-        alt: "FloorOS Command center map with four plants and the Riverside Plant details open: people here, output today, on pace, current bottleneck and needs attention",
-        hint: "All plants on one map. Click one for live numbers, the bottleneck and what needs attention.",
+        alt: "FloorOS Command center map with five sites in Canada and the US and the Calgary Plant details open: people here, output today, on pace, current bottleneck and needs attention",
+        hint: "All sites on one map. Click one for live numbers, the bottleneck and what needs attention.",
       },
       {
         id: "company-live",
         label: "Company view",
-        crumb: "Executive · Company · 4 plants · 8 departments",
+        crumb: "Executive · Company · 5 sites",
         badge: "Updates every 2 s",
         badgeTone: "ok",
         src: "/screenshots/company-live.png",
-        alt: "FloorOS Company view with people here, units per department from Suppliers to Wrap and shipping, and the Switchgear line by stage",
+        alt: "FloorOS Company view with people here, units per department from Planning to Shipping, and the Packaged skids line by stage",
         hint: "People here, units per department in route order, and each line stage by stage.",
       },
     ],
@@ -91,17 +91,17 @@ const SHOWCASES: ShowcaseBlock[] = [
         badgeTone: "live",
         src: "/screenshots/map-live.png",
         clip: "map-live",
-        alt: "FloorOS live floor map from the top with unit tokens coloured by state, a status strip with counts, a unit hover card and the Needs attention list",
+        alt: "FloorOS live floor map from the top with unit tokens coloured by state, a status strip with counts and Needs attention, and a unit hover card",
         hint: "Every unit by state. Point at one to see who is on it and why it waits.",
       },
       {
         id: "line-view",
         label: "Line view",
-        crumb: "Company · Lines · Switchgear",
+        crumb: "Company · Lines · Packaged skids",
         badge: "Supply → ship",
         badgeTone: "default",
         src: "/screenshots/line-view.png",
-        alt: "FloorOS line view of the Switchgear line from Supply through Receive, Fabrication, Assembly and Wiring with units per stage by state and per floor",
+        alt: "FloorOS line view of the Packaged skids line from Supply through Receive, Fabrication, Assembly and Test, with units per stage by state and per floor, and each site below",
         hint: "One line from supply to shipping: units per stage, by state and by floor.",
       },
       {
@@ -112,7 +112,7 @@ const SHOWCASES: ShowcaseBlock[] = [
         badgeTone: "warn",
         src: "/screenshots/board.png",
         clip: "board",
-        alt: "FloorOS live station Board with pace bars and delayed stations first",
+        alt: "FloorOS live station Board: who is on each station, with a pace bar, and the stations waiting for someone",
         hint: "One card per station: who, which task, and a pace bar. Trouble sorts to the top.",
       },
       {
@@ -156,34 +156,62 @@ const SHOWCASES: ShowcaseBlock[] = [
     ],
   },
   {
-    tag: "5 · Bottlenecks",
+    tag: "5 · Reports",
+    title: "Reports that write themselves",
+    tabs: [
+      {
+        id: "reports-summary",
+        label: "Summary",
+        crumb: "Executive · Reports · Summary",
+        badge: "Approved by a person",
+        badgeTone: "ok",
+        src: "/screenshots/reports-summary.png",
+        clip: "reports-summary",
+        alt: "FloorOS Reports Summary for last week: an AI brief approved by a manager with what changed, why and what to do, the alerts card and the headline figures",
+        hint: "Every week AI drafts a brief from your figures. A manager approves it, and unusual days become alerts.",
+      },
+      {
+        id: "reports-my-reports",
+        label: "My reports",
+        crumb: "Reports · My reports",
+        badge: "Ask for a chart",
+        badgeTone: "default",
+        src: "/screenshots/reports-my-reports.png",
+        clip: "reports-ask-chart",
+        alt: "FloorOS My reports: a chart asked for in plain words, with the chart settings the AI picked, to check before saving",
+        hint: "Build your own charts, or ask for one in plain words. AI picks the settings; it never sees the figures.",
+      },
+    ],
+  },
+  {
+    tag: "6 · Bottlenecks",
     title: "The bottleneck, why, and what to do",
     tabs: [
       {
         id: "bottlenecks-ai",
         label: "Causes and fixes",
-        crumb: "Reports · Bottlenecks · Assembly & Wiring",
+        crumb: "Reports · Bottlenecks · Fab Hall A",
         badge: "Figures checked",
         badgeTone: "ok",
         src: "/screenshots/bottlenecks-ai.png",
         clip: "bottlenecks",
-        alt: "FloorOS Bottlenecks report naming the Wiring step as bottleneck, with likely causes and four suggested fixes",
+        alt: "FloorOS Bottlenecks report naming the weld bays as the bottleneck, with likely causes and suggested fixes, each with a Start improvement button",
         hint: "Names the step that limits output, explains why and suggests fixes.",
       },
       {
         id: "bottlenecks-improvements",
-        label: "Measured improvements",
+        label: "Improvements",
         crumb: "Reports · Bottlenecks · Improvements",
         badge: "Before vs. after",
         badgeTone: "default",
         src: "/screenshots/bottlenecks-improvements.png",
-        alt: "FloorOS stage metrics table and Measured improvement card comparing before and after queue wait and output",
-        hint: "Turn a fix into a tracked improvement and compare before and after.",
+        alt: "FloorOS stage figures and an improvement in progress: its before figures, the target and a review date",
+        hint: "Turn a fix into a tracked improvement, then measure it against the figures before.",
       },
     ],
   },
   {
-    tag: "6 · Knowledge & Ask AI",
+    tag: "7 · Knowledge & Ask AI",
     title: "Spoken know-how becomes approved SOPs",
     tabs: [
       {
@@ -220,7 +248,7 @@ const SHOWCASES: ShowcaseBlock[] = [
     ],
   },
   {
-    tag: "7 · People & access",
+    tag: "8 · People & access",
     title: "Who is here, and what each person can open",
     tabs: [
       {
@@ -231,7 +259,7 @@ const SHOWCASES: ShowcaseBlock[] = [
         badgeTone: "live",
         src: "/screenshots/who-is-here.png",
         clip: "who-is-here",
-        alt: "FloorOS Who is here page with each department's people by state, and everyone in Wiring with the task they are on",
+        alt: "FloorOS Who is here page with each department's people by state, and everyone in Fabrication with the task they are on",
         hint: "Pick a department or team to see who is working, on break, busy or free.",
       },
       {
@@ -338,7 +366,7 @@ export function UseCases() {
 
           <article className="case-block reveal">
             <div className="case-head">
-              <span className="tag">8 · Pro (Android)</span>
+              <span className="tag">9 · Pro (Android)</span>
               <h3>Scan, work and speak, even offline</h3>
               <p className="case-summary">
                 The phone app for operators. Scans, work and voice notes sync when back in range.
